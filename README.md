@@ -1,4 +1,4 @@
-README, Version: Main 2.0
+
 М422К
 Состав команды:
 
